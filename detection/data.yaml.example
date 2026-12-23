@@ -1,0 +1,13 @@
+# Copy to data.yaml and point the paths at your labelled set.
+path: ../dataset
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: bacterial_leaf_blight
+  1: blast
+  2: brown_spot
+  3: leaf_smut
+  4: tungro
+  5: healthy
